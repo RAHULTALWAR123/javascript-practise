@@ -1,3 +1,7 @@
+// this is a special keyword in JavaScript that refers to the object
+// that is currently calling the function.
+
+
 // 1. this in global scope--------------
 // In the global scope, `this` refers to the global object. ie in browsers, it refers to `window`.
 
@@ -39,8 +43,9 @@
 
 
 
-// 4. this in an nested function---------------
-// In a nested function, `this` does not refer to the outer object. Instead, it refers to the global object in non-strict mode or is `undefined` in strict mode.
+// 4. this in an arrow function---------------
+// In a arrow function, `this` does not refer to the outer object. 
+// Instead, it refers to the global object in non-strict mode or is `undefined` in strict mode.
 
 // const obj2 = {
 //     name:"Jane",
