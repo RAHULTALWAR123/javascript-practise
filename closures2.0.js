@@ -44,7 +44,7 @@ function x(){
         }
         close(i);
     }
-    console.log("ey");
+    console.log("heyyyy");      
 }
 
 x();
